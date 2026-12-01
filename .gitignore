@@ -1,0 +1,4 @@
+module/build/
+*.pem
+framework-res.apk
+*.jar
